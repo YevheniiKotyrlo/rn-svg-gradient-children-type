@@ -1,0 +1,14 @@
+{
+  "name": "svg-gradient-children-type",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@types/css-tree": "1.0.7",
+    "@types/react": "19.3.0",
+    "css-select": "5.2.2",
+    "css-tree": "1.1.3",
+    "react": "19.1.0",
+    "react-native": "0.80.3",
+    "typescript": "5.9.2"
+  }
+}
